@@ -19,6 +19,9 @@ const FAMILIAS = {
   digital: ["digital", "internet", "tecnologia", "inteligencia artificial", "educacao", "ensino", "curso", "startup"],
 };
 
+// Notícias sobre políticos e partidos ficam de fora: o foco é o negócio do cliente.
+const FORA = ["lula", "bolsonaro", "ministro", "ministra", "deputad", "senador", "partido", "eleic", "stf", "congresso"];
+
 const DIAS = 14;
 const norm = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const clean = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&#8217;/g, "'").replace(/\s+/g, " ").trim();
@@ -53,6 +56,7 @@ for (const i of todas) {
   if (vistos.has(i.link)) continue;
   vistos.add(i.link);
   const t = norm(i.titulo);
+  if (FORA.some((p) => t.includes(p))) continue;
   const fams = Object.entries(FAMILIAS).filter(([, ps]) => ps.some((p) => t.includes(p))).map(([f]) => f);
   if (fams.length === 0 && i.todos) fams.push("todos");
   for (const f of fams) {
