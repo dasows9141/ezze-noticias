@@ -1,6 +1,210 @@
 {
-  "edicao": null,
-  "semana": null,
-  "publicado_em": null,
-  "familias": {}
+  "edicao": "2026-12-20",
+  "semana": "14 a 20 dez",
+  "publicado_em": "2026-12-20T06:53:24-03:00",
+  "familias": {
+    "todos": {
+      "titulo": "Último dia para desistir do Simples ou do regime regular em 2027",
+      "resumo": "Prazo do Simples termina hoje, Desenrola do MEI vai à sanção, número de pequenos negócios cresce e jornada cai para 42 horas.",
+      "notas": [
+        {
+          "titulo": "Prazo para cancelar a opção pelo Simples acaba hoje (20)",
+          "texto": "ME e EPP que querem desfazer a opção pelo Simples Nacional ou pelo regime regular de IBS e CBS têm até este domingo (20). A escolha passa a valer em 1º de janeiro de 2027 e a forma de pagar IBS e CBS vale por seis meses. O regime regular se cancela no gov.br (conta prata ou ouro); o Simples, no Portal do Simples Nacional.",
+          "fonte": "Agência Sebrae",
+          "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
+          "data": "2026-12-17"
+        },
+        {
+          "titulo": "Cancelamento não tem volta para o mesmo período",
+          "texto": "Depois de confirmado, o cancelamento é irretratável e não dá para pedir de novo para o mesmo período. Quem sai do regime regular continua no Simples e passa a pagar IBS e CBS pelo DAS. Quem quer manter as escolhas não precisa fazer nada.",
+          "fonte": "Fenacon",
+          "link": "https://fenacon.org.br/noticias/prazo-para-cancelar-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-domingo/",
+          "data": "2026-12-16"
+        },
+        {
+          "titulo": "Desenrola 3.0 com renegociação de dívidas do MEI vai à sanção",
+          "texto": "A Câmara concluiu a votação na quinta (17) e o texto inclui o MEI. Entram dívidas bancárias de valor original de até R$ 10 mil que, em 25 de setembro de 2026, estavam atrasadas há mais de 720 e menos de 1.645 dias, com descontos a partir de 90%. Ainda falta a sanção para valer.",
+          "fonte": "Agência Sebrae",
+          "link": "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/",
+          "data": "2026-12-17"
+        },
+        {
+          "titulo": "Brasil chega a 24,6 milhões de pequenos negócios ativos",
+          "texto": "Dados do Sebrae mostram alta de 2,3% no 3º trimestre de 2026 sobre 2025 e 1,42 milhão de aberturas no período. Os MEIs foram 77,6% das aberturas. Mais concorrência em quase todos os setores pede atenção à divulgação e ao diferencial do seu negócio.",
+          "fonte": "Brasil 247",
+          "link": "https://brasil247.com/empreender/brasil-chega-a-246-milhoes-de-pequenos-negocios-e-bate-recorde-de-aberturas-no-trimestre",
+          "data": "2026-12-18"
+        },
+        {
+          "titulo": "Jornada de trabalho passou de 44 para 42 horas",
+          "texto": "Com a transição para a escala 5×2, a jornada semanal caiu de 44 para 42 horas a partir de 16 de dezembro. Quem tem funcionários precisa rever escalas, folgas e custo de pessoal, principalmente na reta final das vendas de fim de ano.",
+          "fonte": "Central do Varejo",
+          "link": "https://centraldovarejo.com.br/pequenos-lojistas-entram-na-ultima-semana-de-vendas-de-natal-com-projecao-de-alta-real-de-04/",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    "comercio": {
+      "titulo": "Natal de alta pequena nas lojas e e-commerce acelerado",
+      "resumo": "Projeção de vendas de Natal, crescimento forte das lojas virtuais e volume recorde de entregas.",
+      "notas": [
+        {
+          "titulo": "CNC projeta Natal de R$ 103,7 bilhões, alta real de 0,4%",
+          "texto": "A estimativa é de alta real de 0,4% sobre 2025, com 103,3 mil vagas temporárias, contra 104,8 mil no ano passado. Com crescimento tão pequeno, vale cuidar do estoque e evitar sobra de mercadoria depois da data.",
+          "fonte": "Central do Varejo",
+          "link": "https://centraldovarejo.com.br/pequenos-lojistas-entram-na-ultima-semana-de-vendas-de-natal-com-projecao-de-alta-real-de-04/",
+          "data": "2026-12-18"
+        },
+        {
+          "titulo": "Lojas virtuais faturam 41,6% mais no começo de dezembro",
+          "texto": "Dados da Nuvemshop mostram faturamento 41,6% maior nos primeiros 12 dias de dezembro e 35,4% mais compradores novos. O Pix ficou com 53,7% das escolhas. Ao mesmo tempo, 67,2% dos consumidores ouvidos pelo Reclame Aqui dizem ter reduzido o valor ou a lista de presentes.",
+          "fonte": "Monitor Mercantil",
+          "link": "https://monitormercantil.com.br/natal-no-e-commerce-cresce-mais-de-40-na-primeira-quinzena-de-dezembro",
+          "data": "2026-12-18"
+        },
+        {
+          "titulo": "E-commerce deve passar de 50 milhões de pedidos no Natal",
+          "texto": "A ABIACOM prevê mais de 50 milhões de pedidos no ciclo natalino e alta de 31,1% no volume de entregas. Para quem vende online, a semana pede prazo de envio claro e atenção redobrada a atrasos das transportadoras.",
+          "fonte": "Jornal Empresas & Negócios",
+          "link": "https://jornalempresasenegocios.com.br/outras-colunas/news-ti/newsti-19-12-2026/",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    "beleza_saude": {
+      "titulo": "Anvisa manda apreender toxina botulínica falsificada",
+      "resumo": "Alerta sobre lotes falsos de toxina, mais espaço para academias em galerias e alta da beleza nas vendas online.",
+      "notas": [
+        {
+          "titulo": "Dois lotes falsos de Letybo 200 UI são proibidos",
+          "texto": "A Anvisa determinou na segunda (14) a apreensão dos lotes HGB25045 e HGA25094 de Letybo 200 UI, que são falsificados. Um preenchedor de ácido hialurônico do Instituto Fênix, sem registro, também foi proibido. Clínicas devem conferir lote, rolha e tampa dos frascos em estoque.",
+          "fonte": "TV Sim Brasil",
+          "link": "https://tvsimbrasil.com.br/brasil/beleza-lifestyle/noticia/2026/12/19/anvisa-proibe-toxina-botulinica-falsificada-procedimento-estetico",
+          "data": "2026-12-19"
+        },
+        {
+          "titulo": "Galerias do Carrefour abrem mais espaço para academias em 2027",
+          "texto": "Saúde, beleza e bem-estar já ocupam 18% da área locável das galerias, e estão previstas novas áreas para academias com mais de 15 mil m² em 2027. O movimento mostra procura por ponto em locais de grande circulação, o que aumenta a concorrência para academias e estúdios de bairro.",
+          "fonte": "Mercado&Consumo",
+          "link": "https://mercadoeconsumo.com.br/16/12/2026/noticias-varejo/carrefour-property-amplia-espaco-para-academias-e-servicos-de-bem-estar-nas-galerias/",
+          "data": "2026-12-16"
+        },
+        {
+          "titulo": "Saúde e beleza crescem 47,5% nas compras online de Natal",
+          "texto": "Na primeira quinzena de dezembro, saúde e beleza responderam por 12,3% das transações nas lojas da Nuvemshop, com alta de 47,5% na demanda. Salões e clínicas que vendem produtos podem aproveitar kits de presente e venda pelo celular.",
+          "fonte": "Monitor Mercantil",
+          "link": "https://monitormercantil.com.br/natal-no-e-commerce-cresce-mais-de-40-na-primeira-quinzena-de-dezembro",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    "alimentacao": {
+      "titulo": "Hotéis do Rio passam de 88% de ocupação na virada",
+      "resumo": "Ocupação alta para o Réveillon no Rio e no interior fluminense e dicas do Sebrae para lucrar com grandes eventos.",
+      "notas": [
+        {
+          "titulo": "Rio tem 88,59% de ocupação hoteleira na noite da virada",
+          "texto": "Pesquisa do HotéisRIO divulgada em 15/12 aponta 88,59% de ocupação para a noite da virada e 79,93% na média do período. Ipanema e Leblon lideram, com 83,02%. Bares e restaurantes perto das áreas mais cheias devem reforçar equipe e estoque.",
+          "fonte": "Diário do Rio",
+          "link": "https://diariodorio.com/turismo-e-viagem/2026/12/15/hoteis-do-rio-atingem-8859-de-ocupacao-para-a-noite-da-virada.html",
+          "data": "2026-12-15"
+        },
+        {
+          "titulo": "Interior fluminense também espera hotéis cheios no fim de ano",
+          "texto": "No último Réveillon, cidades do interior do RJ tiveram média de 88,05% de ocupação, segundo a ABIH-RJ. Miguel Pereira espera cerca de 90% neste ano, podendo chegar a 100%. Pousadas e restaurantes dessas cidades têm boa janela para pacotes e reservas antecipadas.",
+          "fonte": "Correio da Manhã",
+          "link": "https://www.correiodamanha.com.br/sul-fluminense/costa-verde/2026/12/amp/344108-cidades-do-sul-fluminense-tem-expectativa-de-alta-ocupacao-hoteleira-no-fim-de-ano.html",
+          "data": "2026-12-17"
+        },
+        {
+          "titulo": "Grandes eventos: faturar mais não é lucrar mais, alerta Sebrae",
+          "texto": "Com o Réveillon do Rio e a posse em Brasília em 5 de janeiro, o Sebrae recomenda calcular custos e margens, negociar antes com fornecedores e avaliar a contratação de temporários. Mercadoria em excesso sem saída depois do evento pesa no capital de giro.",
+          "fonte": "Agência Sebrae",
+          "link": "https://agenciasebrae.com.br/cultura-empreendedora/do-maior-reveillon-do-mundo-a-posse-presidencial-pequenos-negocios-se-preparam-para-ampliar-faturamento/",
+          "data": "2026-12-17"
+        }
+      ]
+    },
+    "servicos": {
+      "titulo": "CNPJ técnico passa a ser obrigatório em janeiro de 2027",
+      "resumo": "Quem precisa do novo cadastro, a transição da jornada de trabalho e um alerta de segurança para sites de clientes.",
+      "notas": [
+        {
+          "titulo": "Profissionais liberais precisam do CNPJ técnico a partir de 1º/1",
+          "texto": "O cadastro de pessoa física com atividade econômica é obrigatório a partir de 1º de janeiro de 2027 e está aberto desde 30 de novembro de 2026. Não é abrir empresa, é um cadastro. Médicos, dentistas e advogados entram independentemente do faturamento.",
+          "fonte": "BPMoney",
+          "link": "https://bpmoney.com.br/economia/cnpj-tecnico-2027-quem-precisa-se-cadastrar/",
+          "data": "2026-12-17"
+        },
+        {
+          "titulo": "Fim da escala 6x1 tem transição e nova etapa em 2027",
+          "texto": "Segundo o Ministério do Trabalho, há uma transição de 180 dias, que depende de negociação coletiva e de condições técnicas ou operacionais. A redução para 40 horas semanais está prevista para dezembro de 2027. Vale planejar desde já escalas e contratos da equipe.",
+          "fonte": "Portas",
+          "link": "https://portas.com.br/noticias/tributacao-de-titulos-e-mudanca-de-jornada-colocam-custos-do-setor-em-foco/",
+          "data": "2026-12-18"
+        },
+        {
+          "titulo": "Ataque usa sites de pequenas empresas para enganar visitantes",
+          "texto": "A Netskope identificou uma campanha que comprometeu 118 sites legítimos, muitos de pequenas empresas e lojas virtuais, e o Brasil está entre os países com mais registros. Agências e consultorias que cuidam de sites de clientes devem revisar atualizações e acessos.",
+          "fonte": "Jornal Empresas & Negócios",
+          "link": "https://jornalempresasenegocios.com.br/outras-colunas/news-ti/newsti-19-12-2026/",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    "imoveis": {
+      "titulo": "Minha Casa Minha Vida tem juros menores e teto maior",
+      "resumo": "Novas regras do MCMV, imposto em LCI e CRI a partir de 2027 e dados de crédito e custo da obra.",
+      "notas": [
+        {
+          "titulo": "FGTS aprova juros menores e teto maior no Minha Casa Minha Vida",
+          "texto": "Nova subfaixa para renda de R$ 5 mil a R$ 7,6 mil terá juros de 7%, e o teto dos imóveis das Faixas 1 e 2 nas metrópoles sobe de R$ 275 mil para R$ 290 mil. Segundo a Abrainc, a capacidade de financiamento sobe de R$ 15 mil a R$ 28 mil, conforme faixa e região.",
+          "fonte": "Seu Dinheiro",
+          "link": "https://www.seudinheiro.com/2026/economia/ate-r-28-mil-a-mais-para-comprar-imovel-saiba-o-que-muda-com-as-novas-regras-do-minha-casa-minha-vida/",
+          "data": "2026-12-17"
+        },
+        {
+          "titulo": "LCI e CRI terão IR de 5% para pessoa física a partir de 2027",
+          "texto": "Pela Lei nº 15.588/2026, rendimentos de pessoas físicas em LCI, CRI e LIG terão IR retido na fonte de 5% a partir de 2027; títulos emitidos e integralizados até 31 de dezembro de 2026 mantêm a regra antiga. O Secovi-SP estima que isso pode somar 0,7 ponto percentual ao custo do financiamento.",
+          "fonte": "Portas",
+          "link": "https://portas.com.br/noticias/tributacao-de-titulos-e-mudanca-de-jornada-colocam-custos-do-setor-em-foco/",
+          "data": "2026-12-18"
+        },
+        {
+          "titulo": "Crédito imobiliário cresce, mas custo da obra sobe 6,77%",
+          "texto": "As concessões de crédito imobiliário somaram R$180,9 bilhões no 1º semestre, alta de 23%. Já o INCC-M subiu 6,77% em 12 meses até novembro, com mão de obra em alta de 7,78%. Para construtoras pequenas, é hora de rever orçamentos e preços de venda.",
+          "fonte": "BORAVER MT",
+          "link": "https://boravermt.com.br/economia/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027/",
+          "data": "2026-12-18"
+        }
+      ]
+    },
+    "digital": {
+      "titulo": "Pix e celular dominam as compras online de fim de ano",
+      "resumo": "Como o cliente está comprando online, por que site lento derruba vendas e um alerta de segurança.",
+      "notas": [
+        {
+          "titulo": "Celular e Pix lideram nas lojas virtuais",
+          "texto": "Nos primeiros 12 dias de dezembro, 80,3% das compras nas lojas da Nuvemshop foram feitas pelo celular e o Pix ficou com 53,7% das escolhas, à frente do cartão (41,4%). Checkout simples no celular e Pix em destaque fazem diferença na conversão.",
+          "fonte": "Monitor Mercantil",
+          "link": "https://monitormercantil.com.br/natal-no-e-commerce-cresce-mais-de-40-na-primeira-quinzena-de-dezembro",
+          "data": "2026-12-18"
+        },
+        {
+          "titulo": "Site lento faz quase metade dos clientes desistir",
+          "texto": "Pesquisa da Locaweb citada pela Central do Varejo mostra que 48% desistiram de uma compra pela demora no carregamento e 35,8% por instabilidades e erros. Testar a velocidade da loja ou da página de vendas antes de campanhas evita perder vendas.",
+          "fonte": "Central do Varejo",
+          "link": "https://centraldovarejo.com.br/pequenos-lojistas-entram-na-ultima-semana-de-vendas-de-natal-com-projecao-de-alta-real-de-04/",
+          "data": "2026-12-18"
+        },
+        {
+          "titulo": "Campanha de ataque compromete sites legítimos de pequenos negócios",
+          "texto": "Segundo a Netskope, 118 sites legítimos foram comprometidos, muitos de pequenas empresas e lojas virtuais, com o Brasil entre os países com mais registros. Manter plataforma e plugins atualizados e revisar acessos de administrador reduz o risco.",
+          "fonte": "Jornal Empresas & Negócios",
+          "link": "https://jornalempresasenegocios.com.br/outras-colunas/news-ti/newsti-19-12-2026/",
+          "data": "2026-12-18"
+        }
+      ]
+    }
+  }
 }
