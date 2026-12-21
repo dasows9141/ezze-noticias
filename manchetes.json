@@ -1,7 +1,43 @@
 {
-  "atualizado_em": "2026-12-20T15:14:28.594Z",
+  "atualizado_em": "2026-12-21T18:54:49.397Z",
   "familias": {
     "todos": [
+      {
+        "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-21T17:46:00.000Z"
+      },
+      {
+        "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-21T16:41:00.000Z"
+      },
+      {
+        "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-21T15:38:32.000Z"
+      },
+      {
+        "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-21T13:45:00.000Z"
+      },
+      {
+        "titulo": "Como preparar o negócio para aproveitar as oportunidades comerciais de 2027",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/como-preparar-o-negocio-para-aproveitar-as-oportunidades-comerciais-de-2027/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-21T12:39:16.000Z"
+      },
+      {
+        "titulo": "Cartão Empreendedor chega ao App Sebrae para impulsionar pequenos negócios da classe C",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/cartao-empreendedor-chega-ao-app-sebrae-para-impulsionar-pequenos-negocios-da-classe-c/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-21T12:09:07.000Z"
+      },
       {
         "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
         "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
@@ -49,33 +85,16 @@
         "link": "https://agenciasebrae.com.br/economia-e-politica/rodadas-de-negocios-aproximam-organizacoes-de-catadores-de-grandes-empresas/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-17T21:36:05.000Z"
-      },
-      {
-        "titulo": "Prazo para cancelar a opção pelo Simples Nacional ou pelo regime regular termina no domingo (20)",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-17T19:50:17.000Z"
-      },
-      {
-        "titulo": "Desenrola 3.0: renegociação de dívidas bancárias do MEI segue para sanção do presidente da República",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-17T17:31:42.000Z"
-      },
-      {
-        "titulo": "Do maior Réveillon do mundo à posse presidencial, pequenos negócios se preparam para ampliar faturamento",
-        "link": "https://agenciasebrae.com.br/cultura-empreendedora/do-maior-reveillon-do-mundo-a-posse-presidencial-pequenos-negocios-se-preparam-para-ampliar-faturamento/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-17T12:45:07.000Z"
-      },
-      {
-        "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
-        "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
-        "fonte": "Receita Federal",
-        "data": "2026-12-10T19:10:40.000Z"
       }
     ],
-    "comercio": [],
+    "comercio": [
+      {
+        "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-20T17:16:00.000Z"
+      }
+    ],
     "beleza_saude": [
       {
         "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
@@ -93,12 +112,6 @@
         "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
         "fonte": "Agência Brasil",
         "data": "2026-12-19T11:42:00.000Z"
-      },
-      {
-        "titulo": "Governo lança projeto para ampliar cidadania digital em favelas",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-18T23:23:00.000Z"
       }
     ]
   }
