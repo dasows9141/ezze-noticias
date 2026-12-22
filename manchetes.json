@@ -1,7 +1,31 @@
 {
-  "atualizado_em": "2026-12-21T18:54:49.397Z",
+  "atualizado_em": "2026-12-22T16:43:39.597Z",
   "familias": {
     "todos": [
+      {
+        "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-22T13:42:26.000Z"
+      },
+      {
+        "titulo": "Rede de conexões fortalece empreendedorismo com arte",
+        "link": "https://agenciasebrae.com.br/cultura-empreendedora/rede-de-conexoes-fortalece-empreendedorismo-com-arte/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-22T13:02:41.000Z"
+      },
+      {
+        "titulo": "CGU e Sebrae lançam guia para descomplicar a integridade nos pequenos negócios",
+        "link": "https://agenciasebrae.com.br/cultura-empreendedora/cgu-e-sebrae-lancam-guia-para-descomplicar-a-integridade-nos-pequenos-negocios/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-22T12:23:19.000Z"
+      },
+      {
+        "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-22T09:54:00.000Z"
+      },
       {
         "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
         "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
@@ -67,24 +91,6 @@
         "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-sistema-ja-permite-cadastro-de-cnpj-tecnico-para-pessoas-fisicas/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-18T12:46:05.000Z"
-      },
-      {
-        "titulo": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
-        "link": "https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-18T12:23:19.000Z"
-      },
-      {
-        "titulo": "Presidente do Sebrae é homenageado na ExpoCatadores, em São Paulo",
-        "link": "https://agenciasebrae.com.br/cultura-empreendedora/presidente-do-sebrae-e-homenageado-na-expocatadores-em-sao-paulo/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-17T23:48:38.000Z"
-      },
-      {
-        "titulo": "Rodadas de negócios aproximam organizações de catadores de grandes empresas",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/rodadas-de-negocios-aproximam-organizacoes-de-catadores-de-grandes-empresas/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-17T21:36:05.000Z"
       }
     ],
     "comercio": [
@@ -95,24 +101,10 @@
         "data": "2026-12-20T17:16:00.000Z"
       }
     ],
-    "beleza_saude": [
-      {
-        "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-19T11:42:00.000Z"
-      }
-    ],
+    "beleza_saude": [],
     "alimentacao": [],
     "servicos": [],
     "imoveis": [],
-    "digital": [
-      {
-        "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-19T11:42:00.000Z"
-      }
-    ]
+    "digital": []
   }
 }
