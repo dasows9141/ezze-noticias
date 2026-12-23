@@ -1,7 +1,25 @@
 {
-  "atualizado_em": "2026-12-22T16:43:39.597Z",
+  "atualizado_em": "2026-12-23T16:35:32.087Z",
   "familias": {
     "todos": [
+      {
+        "titulo": "Dos muros de Curitiba ao mundo, Paulo Auma transforma grafite em profissão e ferramenta de transformação",
+        "link": "https://agenciasebrae.com.br/cultura-empreendedora/dos-muros-de-curitiba-ao-mundo-paulo-auma-transforma-grafite-em-profissao-e-ferramenta-de-transformacao/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-23T12:34:44.000Z"
+      },
+      {
+        "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-22T22:49:00.000Z"
+      },
+      {
+        "titulo": "&#8220;2027 será um grande ano para fortalecer ainda mais o empreendedorismo&#8221;, diz presidente do Sebrae",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o-empreendedorismo-diz-presidente-do-sebrae/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-22T21:05:59.000Z"
+      },
       {
         "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
         "link": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/",
@@ -27,28 +45,10 @@
         "data": "2026-12-22T09:54:00.000Z"
       },
       {
-        "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-21T17:46:00.000Z"
-      },
-      {
-        "titulo": "Pix bate recorde e supera 331 milhões de transações em um dia",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-21T16:41:00.000Z"
-      },
-      {
         "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
         "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-21T15:38:32.000Z"
-      },
-      {
-        "titulo": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-21T13:45:00.000Z"
       },
       {
         "titulo": "Como preparar o negócio para aproveitar as oportunidades comerciais de 2027",
@@ -63,46 +63,22 @@
         "data": "2026-12-21T12:09:07.000Z"
       },
       {
-        "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-19T21:20:00.000Z"
-      },
-      {
-        "titulo": "Governo aceita aumentar período de testes da reforma tributária",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-19T20:26:00.000Z"
-      },
-      {
         "titulo": "Sebrae faz 15 painéis e entrega Prêmio de Economia em encontro da Anpec",
         "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-faz-15-paineis-e-entrega-premio-de-economia-em-encontro-da-anpec/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-18T13:23:51.000Z"
-      },
-      {
-        "titulo": "Férias das crianças, trabalho dos pais: pequenos negócios levam recreação aos condomínios",
-        "link": "https://agenciasebrae.com.br/cultura-empreendedora/ferias-das-criancas-trabalho-dos-pais-pequenos-negocios-levam-recreacao-aos-condominios/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-18T13:07:05.000Z"
-      },
-      {
-        "titulo": "Reforma Tributária: sistema já permite cadastro de &#8216;CNPJ técnico' para pessoas físicas",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-sistema-ja-permite-cadastro-de-cnpj-tecnico-para-pessoas-fisicas/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-18T12:46:05.000Z"
       }
     ],
-    "comercio": [
-      {
-        "titulo": "Maioria dos consumidores deixa compras de Natal para a última semana",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-20T17:16:00.000Z"
-      }
-    ],
+    "comercio": [],
     "beleza_saude": [],
-    "alimentacao": [],
+    "alimentacao": [
+      {
+        "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-23T14:34:00.000Z"
+      }
+    ],
     "servicos": [],
     "imoveis": [],
     "digital": []
