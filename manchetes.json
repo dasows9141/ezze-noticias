@@ -1,18 +1,36 @@
 {
-  "atualizado_em": "2026-12-23T16:35:32.087Z",
+  "atualizado_em": "2026-12-24T16:28:33.976Z",
   "familias": {
     "todos": [
+      {
+        "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-24T16:01:10.000Z"
+      },
+      {
+        "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-24T15:06:00.000Z"
+      },
+      {
+        "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-24T13:10:31.000Z"
+      },
+      {
+        "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
+        "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-24T11:00:55.000Z"
+      },
       {
         "titulo": "Dos muros de Curitiba ao mundo, Paulo Auma transforma grafite em profissão e ferramenta de transformação",
         "link": "https://agenciasebrae.com.br/cultura-empreendedora/dos-muros-de-curitiba-ao-mundo-paulo-auma-transforma-grafite-em-profissao-e-ferramenta-de-transformacao/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-23T12:34:44.000Z"
-      },
-      {
-        "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-22T22:49:00.000Z"
       },
       {
         "titulo": "&#8220;2027 será um grande ano para fortalecer ainda mais o empreendedorismo&#8221;, diz presidente do Sebrae",
@@ -39,12 +57,6 @@
         "data": "2026-12-22T12:23:19.000Z"
       },
       {
-        "titulo": "Receita abre consulta a lote da malha fina do Imposto de renda",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-22T09:54:00.000Z"
-      },
-      {
         "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
         "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
         "fonte": "Agência Sebrae",
@@ -57,16 +69,10 @@
         "data": "2026-12-21T12:39:16.000Z"
       },
       {
-        "titulo": "Cartão Empreendedor chega ao App Sebrae para impulsionar pequenos negócios da classe C",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/cartao-empreendedor-chega-ao-app-sebrae-para-impulsionar-pequenos-negocios-da-classe-c/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-21T12:09:07.000Z"
-      },
-      {
-        "titulo": "Sebrae faz 15 painéis e entrega Prêmio de Economia em encontro da Anpec",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/sebrae-faz-15-paineis-e-entrega-premio-de-economia-em-encontro-da-anpec/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-18T13:23:51.000Z"
+        "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
+        "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
+        "fonte": "Receita Federal",
+        "data": "2026-12-10T19:10:40.000Z"
       }
     ],
     "comercio": [],
