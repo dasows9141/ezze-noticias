@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T16:28:33.976Z",
+  "atualizado_em": "2026-12-25T16:33:18.564Z",
   "familias": {
     "todos": [
       {
@@ -67,24 +67,18 @@
         "link": "https://agenciasebrae.com.br/economia-e-politica/como-preparar-o-negocio-para-aproveitar-as-oportunidades-comerciais-de-2027/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-21T12:39:16.000Z"
-      },
-      {
-        "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
-        "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
-        "fonte": "Receita Federal",
-        "data": "2026-12-10T19:10:40.000Z"
       }
     ],
-    "comercio": [],
-    "beleza_saude": [],
-    "alimentacao": [
+    "comercio": [
       {
-        "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+        "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
         "fonte": "Agência Brasil",
-        "data": "2026-12-23T14:34:00.000Z"
+        "data": "2026-12-25T13:19:00.000Z"
       }
     ],
+    "beleza_saude": [],
+    "alimentacao": [],
     "servicos": [],
     "imoveis": [],
     "digital": []
