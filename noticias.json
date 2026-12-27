@@ -1,208 +1,175 @@
 {
-  "edicao": "2026-12-20",
-  "semana": "14 a 20 dez",
-  "publicado_em": "2026-12-20T06:53:24-03:00",
+  "edicao": "2026-12-27",
+  "semana": "21 a 27 dez",
+  "publicado_em": "2026-12-27T06:52:24-03:00",
   "familias": {
     "todos": {
-      "titulo": "Último dia para desistir do Simples ou do regime regular em 2027",
-      "resumo": "Prazo do Simples termina hoje, Desenrola do MEI vai à sanção, número de pequenos negócios cresce e jornada cai para 42 horas.",
+      "titulo": "IBS e CBS ficam para março; DAS do MEI muda em 2027",
+      "resumo": "Adiamento da cobrança de IBS e CBS, o que vale para as notas em janeiro, novo valor do DAS-MEI, limite de R$ 110 mil e perdão automático de dívidas.",
       "notas": [
         {
-          "titulo": "Prazo para cancelar a opção pelo Simples acaba hoje (20)",
-          "texto": "ME e EPP que querem desfazer a opção pelo Simples Nacional ou pelo regime regular de IBS e CBS têm até este domingo (20). A escolha passa a valer em 1º de janeiro de 2027 e a forma de pagar IBS e CBS vale por seis meses. O regime regular se cancela no gov.br (conta prata ou ouro); o Simples, no Portal do Simples Nacional.",
-          "fonte": "Agência Sebrae",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/prazo-para-cancelar-a-opcao-pelo-simples-nacional-ou-pelo-regime-regular-termina-no-domingo-20/",
-          "data": "2026-12-17"
+          "titulo": "Cobrança de IBS e CBS passa para 1º de março",
+          "texto": "Com o acordo homologado no STF na segunda (21), não haverá IBS nem CBS a pagar em janeiro e fevereiro. PIS e Cofins continuam, ICMS e ISS não mudam, e quem é do Simples segue pagando pela guia DAS. A decisão ainda depende do plenário do STF.",
+          "fonte": "InvestNews",
+          "link": "https://investnews.com.br/negocios/ibs-e-cbs-adiamento/",
+          "data": "2026-12-23"
         },
         {
-          "titulo": "Cancelamento não tem volta para o mesmo período",
-          "texto": "Depois de confirmado, o cancelamento é irretratável e não dá para pedir de novo para o mesmo período. Quem sai do regime regular continua no Simples e passa a pagar IBS e CBS pelo DAS. Quem quer manter as escolhas não precisa fazer nada.",
-          "fonte": "Fenacon",
-          "link": "https://fenacon.org.br/noticias/prazo-para-cancelar-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-domingo/",
-          "data": "2026-12-16"
+          "titulo": "Notas de janeiro e fevereiro funcionam como teste",
+          "texto": "Segundo a Receita, de 1º de janeiro de 2027 as notas destacam CBS de 10,4% e IBS de 0,1%, mas até 28 de fevereiro sem cobrança dos novos tributos. Erros de preenchimento nesse período não geram multa para quem segue o Programa de Conformidade. Empresa do Simples Nacional puro não precisa mudar a emissão até 28 de fevereiro.",
+          "fonte": "Seu Dinheiro",
+          "link": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov/",
+          "data": "2026-12-25"
         },
         {
-          "titulo": "Desenrola 3.0 com renegociação de dívidas do MEI vai à sanção",
-          "texto": "A Câmara concluiu a votação na quinta (17) e o texto inclui o MEI. Entram dívidas bancárias de valor original de até R$ 10 mil que, em 25 de setembro de 2026, estavam atrasadas há mais de 720 e menos de 1.645 dias, com descontos a partir de 90%. Ainda falta a sanção para valer.",
-          "fonte": "Agência Sebrae",
-          "link": "https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/",
-          "data": "2026-12-17"
+          "titulo": "DAS do MEI sobe com o salário mínimo de R$ 1.743",
+          "texto": "A parte do INSS é 5% do salário mínimo e, com todos os tributos, o DAS fica entre R$ 89,15 e R$ 94,15. A guia que vence em 20 de janeiro de 2027 (competência dezembro de 2026) fica entre R$ 82,05 e R$ 87,05. Os valores definitivos valem a partir do vencimento de abril de 2027.",
+          "fonte": "Seu Dinheiro",
+          "link": "https://seudinheiro.com/2026/seu-negocio/das-mei-o-boleto-mensal-do-microempreendedor-fica-pelo-menos-r-710-mais-caro-em-2027-veja-os-novos-valores-giov",
+          "data": "2026-12-24"
         },
         {
-          "titulo": "Brasil chega a 24,6 milhões de pequenos negócios ativos",
-          "texto": "Dados do Sebrae mostram alta de 2,3% no 3º trimestre de 2026 sobre 2025 e 1,42 milhão de aberturas no período. Os MEIs foram 77,6% das aberturas. Mais concorrência em quase todos os setores pede atenção à divulgação e ao diferencial do seu negócio.",
-          "fonte": "Brasil 247",
-          "link": "https://brasil247.com/empreender/brasil-chega-a-246-milhoes-de-pequenos-negocios-e-bate-recorde-de-aberturas-no-trimestre",
-          "data": "2026-12-18"
+          "titulo": "Limite do MEI vai para R$ 110 mil e há nova janela de opção",
+          "texto": "O teto de faturamento do MEI passa de R$ 81 mil para R$ 110 mil. A nova opção pelo Simei pode ser feita entre 4 e 29 de janeiro, e a declaração anual DASN-Simei vai de 1º de janeiro a 31 de maio de 2027.",
+          "fonte": "Seu Dinheiro",
+          "link": "https://seudinheiro.com/2026/seu-negocio/das-mei-o-boleto-mensal-do-microempreendedor-fica-pelo-menos-r-710-mais-caro-em-2027-veja-os-novos-valores-giov",
+          "data": "2026-12-24"
         },
         {
-          "titulo": "Jornada de trabalho passou de 44 para 42 horas",
-          "texto": "Com a transição para a escala 5×2, a jornada semanal caiu de 44 para 42 horas a partir de 16 de dezembro. Quem tem funcionários precisa rever escalas, folgas e custo de pessoal, principalmente na reta final das vendas de fim de ano.",
-          "fonte": "Central do Varejo",
-          "link": "https://centraldovarejo.com.br/pequenos-lojistas-entram-na-ultima-semana-de-vendas-de-natal-com-projecao-de-alta-real-de-04/",
-          "data": "2026-12-18"
+          "titulo": "Perdão de dívidas previdenciárias do MEI é automático",
+          "texto": "A partir de 1º de janeiro, o perdão vale de forma automática para boletos do MEI vencidos até 13 de outubro de 2026. Vale conferir a situação no portal antes de pagar guias antigas.",
+          "fonte": "Seu Dinheiro",
+          "link": "https://seudinheiro.com/2026/seu-negocio/das-mei-o-boleto-mensal-do-microempreendedor-fica-pelo-menos-r-710-mais-caro-em-2027-veja-os-novos-valores-giov",
+          "data": "2026-12-24"
         }
       ]
     },
     "comercio": {
-      "titulo": "Natal de alta pequena nas lojas e e-commerce acelerado",
-      "resumo": "Projeção de vendas de Natal, crescimento forte das lojas virtuais e volume recorde de entregas.",
+      "titulo": "E-commerce dispara no Natal; lojas físicas crescem pouco",
+      "resumo": "Vendas online de fim de ano em alta forte, lojas de rua mais fracas em Minas e alerta da Anvisa sobre produtos vendidos em marketplaces.",
       "notas": [
         {
-          "titulo": "CNC projeta Natal de R$ 103,7 bilhões, alta real de 0,4%",
-          "texto": "A estimativa é de alta real de 0,4% sobre 2025, com 103,3 mil vagas temporárias, contra 104,8 mil no ano passado. Com crescimento tão pequeno, vale cuidar do estoque e evitar sobra de mercadoria depois da data.",
-          "fonte": "Central do Varejo",
-          "link": "https://centraldovarejo.com.br/pequenos-lojistas-entram-na-ultima-semana-de-vendas-de-natal-com-projecao-de-alta-real-de-04/",
-          "data": "2026-12-18"
+          "titulo": "Compras online sobem 21,2% nas festas, diz Visa",
+          "texto": "Levantamento da Visa mostra alta de 21,2% nos gastos no e-commerce nas festas de 2026, contra 2,5% nas lojas físicas e 5,5% no varejo como um todo, nas sete semanas desde 1º de novembro. As lojas físicas ainda ficam com 81% do consumo, então vale estar nos dois canais.",
+          "fonte": "O Povo (Agência Estado)",
+          "link": "https://www.opovo.com.br/noticias/economia/2026/12/23/gastos-no-e-commerce-do-brasil-crescem-212-antes-das-festas-e-sao-destaque-no-mundo-diz-visa.html",
+          "data": "2026-12-23"
         },
         {
-          "titulo": "Lojas virtuais faturam 41,6% mais no começo de dezembro",
-          "texto": "Dados da Nuvemshop mostram faturamento 41,6% maior nos primeiros 12 dias de dezembro e 35,4% mais compradores novos. O Pix ficou com 53,7% das escolhas. Ao mesmo tempo, 67,2% dos consumidores ouvidos pelo Reclame Aqui dizem ter reduzido o valor ou a lista de presentes.",
-          "fonte": "Monitor Mercantil",
-          "link": "https://monitormercantil.com.br/natal-no-e-commerce-cresce-mais-de-40-na-primeira-quinzena-de-dezembro",
-          "data": "2026-12-18"
+          "titulo": "Semana do Natal movimenta R$ 8,96 bilhões online",
+          "texto": "Entre 17 e 23 de dezembro o e-commerce faturou R$ 8,96 bilhões, alta de 23,5%, segundo Confi/Neotrust. Eletrodomésticos lideraram, vestuário caiu 3,4% e ar e ventilação mais que dobrou com o calor. O tíquete médio por item ficou em R$ 138,91.",
+          "fonte": "Forbes Brasil",
+          "link": "https://forbes.com.br/forbes-money/2026/12/semana-do-natal-movimenta-r-896-bilhoes-no-e-commerce-brasileiro-alta-de-235/",
+          "data": "2026-12-25"
         },
         {
-          "titulo": "E-commerce deve passar de 50 milhões de pedidos no Natal",
-          "texto": "A ABIACOM prevê mais de 50 milhões de pedidos no ciclo natalino e alta de 31,1% no volume de entregas. Para quem vende online, a semana pede prazo de envio claro e atenção redobrada a atrasos das transportadoras.",
-          "fonte": "Jornal Empresas & Negócios",
-          "link": "https://jornalempresasenegocios.com.br/outras-colunas/news-ti/newsti-19-12-2026/",
-          "data": "2026-12-18"
+          "titulo": "Natal desigual no comércio de rua em Minas",
+          "texto": "Lojistas de BH relatam resultados diferentes: uma rede infantil vê movimento cerca de 15% abaixo de 2025, enquanto uma loja que vende metade pela internet projeta alta. Os outlets do Grupo Mário Valadares cresceram 2,5% nos primeiros 20 dias de dezembro. Preço alto e cautela com 2027 pesam.",
+          "fonte": "Diário do Comércio",
+          "link": "https://diariodocomercio.com.br/economia/comercio-mineiro-natal-vendas/",
+          "data": "2026-12-23"
+        },
+        {
+          "titulo": "Anvisa manda apreender produto antimofo vendido online",
+          "texto": "O Stop Mofo, vendido em marketplaces e no Instagram, não tem registro sanitário e a fabricante não tem autorização de funcionamento. O desentupidor Vulcão Poderoso também foi proibido. Quem revende deve retirar os itens do catálogo.",
+          "fonte": "O Povo (Agência Brasil)",
+          "link": "https://www.opovo.com.br/noticias/saude/2026/12/21/amp/anvisa-proibe-venda-de-produto-antimofo-sem-registro-sanitario.html",
+          "data": "2026-12-21"
+        },
+        {
+          "titulo": "Incensos importados HXJ Chen são proibidos",
+          "texto": "A Anvisa determinou a apreensão de incensos e aromatizadores da marca HXJ Chen, importados sem regularização por empresa sem autorização para importar. Lojas de decoração e presentes devem conferir o estoque.",
+          "fonte": "Anvisa",
+          "link": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-proibe-incensos-cosmeticos-e-produtomedico",
+          "data": "2026-12-22"
         }
       ]
     },
     "beleza_saude": {
-      "titulo": "Anvisa manda apreender toxina botulínica falsificada",
-      "resumo": "Alerta sobre lotes falsos de toxina, mais espaço para academias em galerias e alta da beleza nas vendas online.",
+      "titulo": "Anvisa recolhe produto médico e proíbe protetores solares",
+      "resumo": "Medidas da Anvisa que afetam clínicas e salões e a alta da beleza no e-commerce de Natal.",
       "notas": [
         {
-          "titulo": "Dois lotes falsos de Letybo 200 UI são proibidos",
-          "texto": "A Anvisa determinou na segunda (14) a apreensão dos lotes HGB25045 e HGA25094 de Letybo 200 UI, que são falsificados. Um preenchedor de ácido hialurônico do Instituto Fênix, sem registro, também foi proibido. Clínicas devem conferir lote, rolha e tampa dos frascos em estoque.",
-          "fonte": "TV Sim Brasil",
-          "link": "https://tvsimbrasil.com.br/brasil/beleza-lifestyle/noticia/2026/12/19/anvisa-proibe-toxina-botulinica-falsificada-procedimento-estetico",
-          "data": "2026-12-19"
+          "titulo": "Lotes do Beta-Pro Inject devem ser recolhidos",
+          "texto": "A Anvisa mandou recolher lotes do produto médico Beta-Pro Inject, da Procell, fabricados a partir de 13/11/2026, por fabricação fora das regras da RDC nº 665/2022. Clínicas que usam o produto devem checar os lotes em estoque.",
+          "fonte": "Anvisa",
+          "link": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-proibe-incensos-cosmeticos-e-produtomedico",
+          "data": "2026-12-22"
         },
         {
-          "titulo": "Galerias do Carrefour abrem mais espaço para academias em 2027",
-          "texto": "Saúde, beleza e bem-estar já ocupam 18% da área locável das galerias, e estão previstas novas áreas para academias com mais de 15 mil m² em 2027. O movimento mostra procura por ponto em locais de grande circulação, o que aumenta a concorrência para academias e estúdios de bairro.",
-          "fonte": "Mercado&Consumo",
-          "link": "https://mercadoeconsumo.com.br/16/12/2026/noticias-varejo/carrefour-property-amplia-espaco-para-academias-e-servicos-de-bem-estar-nas-galerias/",
-          "data": "2026-12-16"
+          "titulo": "Protetores solares e repelentes da Henlau proibidos",
+          "texto": "Cosméticos da Henlau Química, incluindo repelentes e protetores solares, fabricados até 17/04/2026 tiveram a venda proibida. Salões, farmácias e lojas que revendem esses itens precisam tirá-los das prateleiras.",
+          "fonte": "Anvisa",
+          "link": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-proibe-incensos-cosmeticos-e-produtomedico",
+          "data": "2026-12-22"
         },
         {
-          "titulo": "Saúde e beleza crescem 47,5% nas compras online de Natal",
-          "texto": "Na primeira quinzena de dezembro, saúde e beleza responderam por 12,3% das transações nas lojas da Nuvemshop, com alta de 47,5% na demanda. Salões e clínicas que vendem produtos podem aproveitar kits de presente e venda pelo celular.",
-          "fonte": "Monitor Mercantil",
-          "link": "https://monitormercantil.com.br/natal-no-e-commerce-cresce-mais-de-40-na-primeira-quinzena-de-dezembro",
-          "data": "2026-12-18"
-        }
-      ]
-    },
-    "alimentacao": {
-      "titulo": "Hotéis do Rio passam de 88% de ocupação na virada",
-      "resumo": "Ocupação alta para o Réveillon no Rio e no interior fluminense e dicas do Sebrae para lucrar com grandes eventos.",
-      "notas": [
-        {
-          "titulo": "Rio tem 88,59% de ocupação hoteleira na noite da virada",
-          "texto": "Pesquisa do HotéisRIO divulgada em 15/12 aponta 88,59% de ocupação para a noite da virada e 79,93% na média do período. Ipanema e Leblon lideram, com 83,02%. Bares e restaurantes perto das áreas mais cheias devem reforçar equipe e estoque.",
-          "fonte": "Diário do Rio",
-          "link": "https://diariodorio.com/turismo-e-viagem/2026/12/15/hoteis-do-rio-atingem-8859-de-ocupacao-para-a-noite-da-virada.html",
-          "data": "2026-12-15"
-        },
-        {
-          "titulo": "Interior fluminense também espera hotéis cheios no fim de ano",
-          "texto": "No último Réveillon, cidades do interior do RJ tiveram média de 88,05% de ocupação, segundo a ABIH-RJ. Miguel Pereira espera cerca de 90% neste ano, podendo chegar a 100%. Pousadas e restaurantes dessas cidades têm boa janela para pacotes e reservas antecipadas.",
-          "fonte": "Correio da Manhã",
-          "link": "https://www.correiodamanha.com.br/sul-fluminense/costa-verde/2026/12/amp/344108-cidades-do-sul-fluminense-tem-expectativa-de-alta-ocupacao-hoteleira-no-fim-de-ano.html",
-          "data": "2026-12-17"
-        },
-        {
-          "titulo": "Grandes eventos: faturar mais não é lucrar mais, alerta Sebrae",
-          "texto": "Com o Réveillon do Rio e a posse em Brasília em 5 de janeiro, o Sebrae recomenda calcular custos e margens, negociar antes com fornecedores e avaliar a contratação de temporários. Mercadoria em excesso sem saída depois do evento pesa no capital de giro.",
-          "fonte": "Agência Sebrae",
-          "link": "https://agenciasebrae.com.br/cultura-empreendedora/do-maior-reveillon-do-mundo-a-posse-presidencial-pequenos-negocios-se-preparam-para-ampliar-faturamento/",
-          "data": "2026-12-17"
+          "titulo": "Beleza e perfumaria cresce 62,5% no e-commerce de Natal",
+          "texto": "Na semana de 17 a 23 de dezembro, a categoria beleza e perfumaria faturou R$ 466 milhões online, alta de 62,5%, segundo Confi/Neotrust. Já as canetas emagrecedoras tiveram queda de 21,8% no faturamento com preço médio menor.",
+          "fonte": "Forbes Brasil",
+          "link": "https://forbes.com.br/forbes-money/2026/12/semana-do-natal-movimenta-r-896-bilhoes-no-e-commerce-brasileiro-alta-de-235/",
+          "data": "2026-12-25"
         }
       ]
     },
     "servicos": {
-      "titulo": "CNPJ técnico passa a ser obrigatório em janeiro de 2027",
-      "resumo": "Quem precisa do novo cadastro, a transição da jornada de trabalho e um alerta de segurança para sites de clientes.",
+      "titulo": "Susep muda regras para corretores; notas de serviço em teste",
+      "resumo": "Nova norma da Susep para corretores de seguros e o que muda na emissão de notas fiscais de serviço em janeiro e fevereiro.",
       "notas": [
         {
-          "titulo": "Profissionais liberais precisam do CNPJ técnico a partir de 1º/1",
-          "texto": "O cadastro de pessoa física com atividade econômica é obrigatório a partir de 1º de janeiro de 2027 e está aberto desde 30 de novembro de 2026. Não é abrir empresa, é um cadastro. Médicos, dentistas e advogados entram independentemente do faturamento.",
-          "fonte": "BPMoney",
-          "link": "https://bpmoney.com.br/economia/cnpj-tecnico-2027-quem-precisa-se-cadastrar/",
-          "data": "2026-12-17"
+          "titulo": "Susep cria habilitações por segmento para corretores",
+          "texto": "A Resolução Susep nº 111/2026 traz habilitações técnico-profissionais em Microsseguros, Capitalização, Pessoas e Previdência, Danos Ordinários e Danos Complexos, além da habilitação plena. Ela revoga 14 circulares.",
+          "fonte": "Susep",
+          "link": "https://www.gov.br/susep/pt-br/central-de-conteudos/noticias/2026/dezembro/susep-publica-norma-que-atualiza-regras-para-corretores-de-seguros-e-entidades-autorreguladoras",
+          "data": "2026-12-22"
         },
         {
-          "titulo": "Fim da escala 6x1 tem transição e nova etapa em 2027",
-          "texto": "Segundo o Ministério do Trabalho, há uma transição de 180 dias, que depende de negociação coletiva e de condições técnicas ou operacionais. A redução para 40 horas semanais está prevista para dezembro de 2027. Vale planejar desde já escalas e contratos da equipe.",
-          "fonte": "Portas",
-          "link": "https://portas.com.br/noticias/tributacao-de-titulos-e-mudanca-de-jornada-colocam-custos-do-setor-em-foco/",
-          "data": "2026-12-18"
+          "titulo": "Nova regra dos corretores só vale daqui a um ano",
+          "texto": "A norma entra em vigor um ano após a publicação. Cursos iniciados antes podem ser concluídos com a grade atual e quem já tem habilitação a mantém, o que dá tempo para corretoras se organizarem.",
+          "fonte": "Susep",
+          "link": "https://www.gov.br/susep/pt-br/central-de-conteudos/noticias/2026/dezembro/susep-publica-norma-que-atualiza-regras-para-corretores-de-seguros-e-entidades-autorreguladoras",
+          "data": "2026-12-22"
         },
         {
-          "titulo": "Ataque usa sites de pequenas empresas para enganar visitantes",
-          "texto": "A Netskope identificou uma campanha que comprometeu 118 sites legítimos, muitos de pequenas empresas e lojas virtuais, e o Brasil está entre os países com mais registros. Agências e consultorias que cuidam de sites de clientes devem revisar atualizações e acessos.",
-          "fonte": "Jornal Empresas & Negócios",
-          "link": "https://jornalempresasenegocios.com.br/outras-colunas/news-ti/newsti-19-12-2026/",
-          "data": "2026-12-18"
+          "titulo": "Notas de serviço: emitir como em 2026 até sair instrução",
+          "texto": "O acordo que adiou IBS e CBS não detalha como preencher as notas. Até haver orientação, especialista ouvido recomenda emitir como em 2026. O calendário original previa a NFS-e no novo modelo a partir de 1º de janeiro.",
+          "fonte": "InvestNews",
+          "link": "https://investnews.com.br/negocios/ibs-e-cbs-adiamento/",
+          "data": "2026-12-23"
+        },
+        {
+          "titulo": "Simples que optou pelo regime regular segue as novas exigências",
+          "texto": "Pela nota da Receita, empresa do Simples que escolheu pagar IBS e CBS pelo regime regular precisa seguir as mesmas regras de destaque nas notas dos demais contribuintes. Já o Simples puro não muda a emissão até 28 de fevereiro de 2027.",
+          "fonte": "Seu Dinheiro",
+          "link": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov/",
+          "data": "2026-12-25"
         }
       ]
     },
     "imoveis": {
-      "titulo": "Minha Casa Minha Vida tem juros menores e teto maior",
-      "resumo": "Novas regras do MCMV, imposto em LCI e CRI a partir de 2027 e dados de crédito e custo da obra.",
+      "titulo": "Governo projeta R$ 195 bilhões para o MCMV em 2027",
+      "resumo": "Orçamento do Minha Casa Minha Vida para 2027, pedido dos bancos sobre o novo modelo de crédito e consulta sobre códigos de obras.",
       "notas": [
         {
-          "titulo": "FGTS aprova juros menores e teto maior no Minha Casa Minha Vida",
-          "texto": "Nova subfaixa para renda de R$ 5 mil a R$ 7,6 mil terá juros de 7%, e o teto dos imóveis das Faixas 1 e 2 nas metrópoles sobe de R$ 275 mil para R$ 290 mil. Segundo a Abrainc, a capacidade de financiamento sobe de R$ 15 mil a R$ 28 mil, conforme faixa e região.",
-          "fonte": "Seu Dinheiro",
-          "link": "https://www.seudinheiro.com/2026/economia/ate-r-28-mil-a-mais-para-comprar-imovel-saiba-o-que-muda-com-as-novas-regras-do-minha-casa-minha-vida/",
-          "data": "2026-12-17"
+          "titulo": "MCMV deve ter cerca de R$ 195 bilhões em 2027",
+          "texto": "O governo projeta aproximadamente R$ 195 bilhões para o programa em 2027, frente a R$ 200 bilhões aplicados em 2026. Já estão garantidos R$ 144 bilhões do FGTS e R$ 40 bilhões do Fundo Social; o restante depende de pedido do Ministério das Cidades.",
+          "fonte": "Registro de Imóveis do Brasil",
+          "link": "https://www.registrodeimoveis.org.br/governo-planeja-destinar-r-195-bilhoes-para-o-mcmv-em-2027",
+          "data": "2026-12-21"
         },
         {
-          "titulo": "LCI e CRI terão IR de 5% para pessoa física a partir de 2027",
-          "texto": "Pela Lei nº 15.588/2026, rendimentos de pessoas físicas em LCI, CRI e LIG terão IR retido na fonte de 5% a partir de 2027; títulos emitidos e integralizados até 31 de dezembro de 2026 mantêm a regra antiga. O Secovi-SP estima que isso pode somar 0,7 ponto percentual ao custo do financiamento.",
-          "fonte": "Portas",
-          "link": "https://portas.com.br/noticias/tributacao-de-titulos-e-mudanca-de-jornada-colocam-custos-do-setor-em-foco/",
-          "data": "2026-12-18"
+          "titulo": "Bancos pedem adiar novo modelo de crédito imobiliário",
+          "texto": "Os bancos pediram para adiar por 12 meses o novo modelo de crédito imobiliário, que entra em vigor em janeiro, e para acabar com o teto de juros de 12%. O governo diz que o pedido precisa de análise conjunta de Cidades, Fazenda, Planejamento e Banco Central.",
+          "fonte": "Registro de Imóveis do Brasil",
+          "link": "https://www.registrodeimoveis.org.br/governo-planeja-destinar-r-195-bilhoes-para-o-mcmv-em-2027",
+          "data": "2026-12-21"
         },
         {
-          "titulo": "Crédito imobiliário cresce, mas custo da obra sobe 6,77%",
-          "texto": "As concessões de crédito imobiliário somaram R$180,9 bilhões no 1º semestre, alta de 23%. Já o INCC-M subiu 6,77% em 12 meses até novembro, com mão de obra em alta de 7,78%. Para construtoras pequenas, é hora de rever orçamentos e preços de venda.",
-          "fonte": "BORAVER MT",
-          "link": "https://boravermt.com.br/economia/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027/",
-          "data": "2026-12-18"
-        }
-      ]
-    },
-    "digital": {
-      "titulo": "Pix e celular dominam as compras online de fim de ano",
-      "resumo": "Como o cliente está comprando online, por que site lento derruba vendas e um alerta de segurança.",
-      "notas": [
-        {
-          "titulo": "Celular e Pix lideram nas lojas virtuais",
-          "texto": "Nos primeiros 12 dias de dezembro, 80,3% das compras nas lojas da Nuvemshop foram feitas pelo celular e o Pix ficou com 53,7% das escolhas, à frente do cartão (41,4%). Checkout simples no celular e Pix em destaque fazem diferença na conversão.",
-          "fonte": "Monitor Mercantil",
-          "link": "https://monitormercantil.com.br/natal-no-e-commerce-cresce-mais-de-40-na-primeira-quinzena-de-dezembro",
-          "data": "2026-12-18"
-        },
-        {
-          "titulo": "Site lento faz quase metade dos clientes desistir",
-          "texto": "Pesquisa da Locaweb citada pela Central do Varejo mostra que 48% desistiram de uma compra pela demora no carregamento e 35,8% por instabilidades e erros. Testar a velocidade da loja ou da página de vendas antes de campanhas evita perder vendas.",
-          "fonte": "Central do Varejo",
-          "link": "https://centraldovarejo.com.br/pequenos-lojistas-entram-na-ultima-semana-de-vendas-de-natal-com-projecao-de-alta-real-de-04/",
-          "data": "2026-12-18"
-        },
-        {
-          "titulo": "Campanha de ataque compromete sites legítimos de pequenos negócios",
-          "texto": "Segundo a Netskope, 118 sites legítimos foram comprometidos, muitos de pequenas empresas e lojas virtuais, com o Brasil entre os países com mais registros. Manter plataforma e plugins atualizados e revisar acessos de administrador reduz o risco.",
-          "fonte": "Jornal Empresas & Negócios",
-          "link": "https://jornalempresasenegocios.com.br/outras-colunas/news-ti/newsti-19-12-2026/",
-          "data": "2026-12-18"
+          "titulo": "Consulta pública sobre códigos de obras municipais",
+          "texto": "O governo abriu consulta pública sobre os códigos municipais de obras, com economia estimada de 15% a 20%. Em 2026 o programa somou 2,9 milhões de contratos assinados.",
+          "fonte": "Registro de Imóveis do Brasil",
+          "link": "https://www.registrodeimoveis.org.br/governo-planeja-destinar-r-195-bilhoes-para-o-mcmv-em-2027",
+          "data": "2026-12-21"
         }
       ]
     }
