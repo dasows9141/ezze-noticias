@@ -1,7 +1,31 @@
 {
-  "atualizado_em": "2026-12-27T16:08:15.968Z",
+  "atualizado_em": "2026-12-28T19:59:28.401Z",
   "familias": {
     "todos": [
+      {
+        "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-28T17:19:16.000Z"
+      },
+      {
+        "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-28T15:27:00.000Z"
+      },
+      {
+        "titulo": "Castiel Vitorino Brasileiro transforma arte, liberdade e ancestralidade em trajetória empreendedora",
+        "link": "https://agenciasebrae.com.br/cultura-empreendedora/castiel-vitorino-brasileiro-transforma-arte-liberdade-e-ancestralidade-em-trajetoria-empreendedora/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-28T11:08:47.000Z"
+      },
+      {
+        "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-27T18:24:00.000Z"
+      },
       {
         "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
         "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
@@ -61,18 +85,6 @@
         "link": "https://agenciasebrae.com.br/cultura-empreendedora/cgu-e-sebrae-lancam-guia-para-descomplicar-a-integridade-nos-pequenos-negocios/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-22T12:23:19.000Z"
-      },
-      {
-        "titulo": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-21T15:38:32.000Z"
-      },
-      {
-        "titulo": "Como preparar o negócio para aproveitar as oportunidades comerciais de 2027",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/como-preparar-o-negocio-para-aproveitar-as-oportunidades-comerciais-de-2027/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-21T12:39:16.000Z"
       }
     ],
     "comercio": [
@@ -85,7 +97,14 @@
     ],
     "beleza_saude": [],
     "alimentacao": [],
-    "servicos": [],
+    "servicos": [
+      {
+        "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-27T18:24:00.000Z"
+      }
+    ],
     "imoveis": [],
     "digital": []
   }
