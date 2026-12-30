@@ -1,7 +1,25 @@
 {
-  "atualizado_em": "2026-12-29T17:14:08.419Z",
+  "atualizado_em": "2026-12-30T16:58:51.217Z",
   "familias": {
     "todos": [
+      {
+        "titulo": "Carina Horopakó transforma memória ancestral em arte, renda e protagonismo indígena",
+        "link": "https://agenciasebrae.com.br/cultura-empreendedora/carina-horopako-transforma-memoria-ancestral-em-arte-renda-e-protagonismo-indigena/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-30T10:32:40.000Z"
+      },
+      {
+        "titulo": "Atenção, MEI: novo teto de faturamento começa sexta-feira",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/atencao-mei-novo-teto-de-faturamento-comeca-sexta-feira/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-30T10:21:31.000Z"
+      },
+      {
+        "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-30T10:14:00.000Z"
+      },
       {
         "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
         "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
@@ -21,46 +39,16 @@
         "data": "2026-12-29T11:32:01.000Z"
       },
       {
-        "titulo": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-28T22:58:00.000Z"
-      },
-      {
-        "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-28T21:08:00.000Z"
-      },
-      {
         "titulo": "Saiba como se proteger de golpes com falso ‘Pix MEI’ e cobranças indevidas",
         "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-28T17:19:16.000Z"
       },
       {
-        "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-28T15:27:00.000Z"
-      },
-      {
         "titulo": "Castiel Vitorino Brasileiro transforma arte, liberdade e ancestralidade em trajetória empreendedora",
         "link": "https://agenciasebrae.com.br/cultura-empreendedora/castiel-vitorino-brasileiro-transforma-arte-liberdade-e-ancestralidade-em-trajetoria-empreendedora/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-28T11:08:47.000Z"
-      },
-      {
-        "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-27T18:24:00.000Z"
-      },
-      {
-        "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-25T20:05:00.000Z"
       },
       {
         "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
@@ -79,39 +67,20 @@
         "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-24T11:00:55.000Z"
-      },
-      {
-        "titulo": "Dos muros de Curitiba ao mundo, Paulo Auma transforma grafite em profissão e ferramenta de transformação",
-        "link": "https://agenciasebrae.com.br/cultura-empreendedora/dos-muros-de-curitiba-ao-mundo-paulo-auma-transforma-grafite-em-profissao-e-ferramenta-de-transformacao/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-23T12:34:44.000Z"
-      },
-      {
-        "titulo": "&#8220;2027 será um grande ano para fortalecer ainda mais o empreendedorismo&#8221;, diz presidente do Sebrae",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/2027-sera-um-grande-ano-para-fortalecer-ainda-mais-o-empreendedorismo-diz-presidente-do-sebrae/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-22T21:05:59.000Z"
       }
     ],
-    "comercio": [
-      {
-        "titulo": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-28T21:08:00.000Z"
-      }
-    ],
+    "comercio": [],
     "beleza_saude": [],
     "alimentacao": [],
-    "servicos": [
-      {
-        "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até 28/2",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-28-2",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-27T18:24:00.000Z"
-      }
-    ],
+    "servicos": [],
     "imoveis": [],
-    "digital": []
+    "digital": [
+      {
+        "titulo": "BC abre concurso e adota medida que amplia participação feminina",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-30T16:15:00.000Z"
+      }
+    ]
   }
 }
