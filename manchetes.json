@@ -1,7 +1,31 @@
 {
-  "atualizado_em": "2026-12-30T16:58:51.217Z",
+  "atualizado_em": "2026-12-31T17:09:47.938Z",
   "familias": {
     "todos": [
+      {
+        "titulo": "Cerca de 4 milhões de MEI terão as dívidas com a União perdoadas nesta sexta-feira (1º)",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/cerca-de-4-milhoes-de-mei-terao-as-dividas-com-a-uniao-perdoadas-nesta-sexta-feira-1o/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-31T15:55:02.000Z"
+      },
+      {
+        "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-31T14:22:00.000Z"
+      },
+      {
+        "titulo": "Feira do Empreendedor 2027 abre pré-inscrições para mais de mil reuniões de negócios",
+        "link": "https://agenciasebrae.com.br/economia-e-politica/feira-do-empreendedor-2027-abre-pre-inscricoes-para-mais-de-mil-reunioes-de-negocios/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-30T22:43:21.000Z"
+      },
+      {
+        "titulo": "Abacaxi de Pombos (PE) conquista último selo de Indicação Geográfica do ano",
+        "link": "https://agenciasebrae.com.br/arquivo/abacaxi-de-pombos-pe-conquista-ultimo-selo-de-indicacao-geografica-do-ano/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-30T19:12:26.000Z"
+      },
       {
         "titulo": "Carina Horopakó transforma memória ancestral em arte, renda e protagonismo indígena",
         "link": "https://agenciasebrae.com.br/cultura-empreendedora/carina-horopako-transforma-memoria-ancestral-em-arte-renda-e-protagonismo-indigena/",
@@ -13,12 +37,6 @@
         "link": "https://agenciasebrae.com.br/economia-e-politica/atencao-mei-novo-teto-de-faturamento-comeca-sexta-feira/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-30T10:21:31.000Z"
-      },
-      {
-        "titulo": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-30T10:14:00.000Z"
       },
       {
         "titulo": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
@@ -49,31 +67,20 @@
         "link": "https://agenciasebrae.com.br/cultura-empreendedora/castiel-vitorino-brasileiro-transforma-arte-liberdade-e-ancestralidade-em-trajetoria-empreendedora/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-28T11:08:47.000Z"
-      },
-      {
-        "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-24T16:01:10.000Z"
-      },
-      {
-        "titulo": "Reforma Tributária fica para março de 2027; saiba o que muda para sua empresa",
-        "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-fica-para-marco-de-2027-saiba-o-que-muda-para-sua-empresa/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-24T13:10:31.000Z"
-      },
-      {
-        "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
-        "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-24T11:00:55.000Z"
       }
     ],
     "comercio": [],
     "beleza_saude": [],
     "alimentacao": [],
     "servicos": [],
-    "imoveis": [],
+    "imoveis": [
+      {
+        "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-31T14:22:00.000Z"
+      }
+    ],
     "digital": [
       {
         "titulo": "BC abre concurso e adota medida que amplia participação feminina",
