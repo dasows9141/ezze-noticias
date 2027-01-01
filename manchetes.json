@@ -1,7 +1,31 @@
 {
-  "atualizado_em": "2026-12-31T17:09:47.938Z",
+  "atualizado_em": "2027-01-01T17:21:51.847Z",
   "familias": {
     "todos": [
+      {
+        "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+        "fonte": "Agência Brasil",
+        "data": "2027-01-01T15:01:00.000Z"
+      },
+      {
+        "titulo": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+        "fonte": "Agência Brasil",
+        "data": "2027-01-01T14:17:00.000Z"
+      },
+      {
+        "titulo": "Sustentabilidade e inclusão: Sebrae apoia cooperativas de catadores na gestão de resíduos da Posse Presidencial",
+        "link": "https://agenciasebrae.com.br/arquivo/sustentabilidade-e-inclusao-sebrae-apoia-cooperativas-de-catadores-na-gestao-de-residuos-da-posse-presidencial/",
+        "fonte": "Agência Sebrae",
+        "data": "2026-12-31T19:22:28.000Z"
+      },
+      {
+        "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+        "fonte": "Agência Brasil",
+        "data": "2026-12-31T17:06:00.000Z"
+      },
       {
         "titulo": "Cerca de 4 milhões de MEI terão as dívidas com a União perdoadas nesta sexta-feira (1º)",
         "link": "https://agenciasebrae.com.br/economia-e-politica/cerca-de-4-milhoes-de-mei-terao-as-dividas-com-a-uniao-perdoadas-nesta-sexta-feira-1o/",
@@ -61,12 +85,6 @@
         "link": "https://agenciasebrae.com.br/economia-e-politica/saiba-como-se-proteger-de-golpes-com-falso-pix-mei-e-cobrancas-indevidas/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-28T17:19:16.000Z"
-      },
-      {
-        "titulo": "Castiel Vitorino Brasileiro transforma arte, liberdade e ancestralidade em trajetória empreendedora",
-        "link": "https://agenciasebrae.com.br/cultura-empreendedora/castiel-vitorino-brasileiro-transforma-arte-liberdade-e-ancestralidade-em-trajetoria-empreendedora/",
-        "fonte": "Agência Sebrae",
-        "data": "2026-12-28T11:08:47.000Z"
       }
     ],
     "comercio": [],
@@ -81,13 +99,6 @@
         "data": "2026-12-31T14:22:00.000Z"
       }
     ],
-    "digital": [
-      {
-        "titulo": "BC abre concurso e adota medida que amplia participação feminina",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-abre-concurso-e-adota-medida-que-amplia-participacao-feminina",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-30T16:15:00.000Z"
-      }
-    ]
+    "digital": []
   }
 }
