@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T17:21:51.847Z",
+  "atualizado_em": "2027-01-02T16:15:15.862Z",
   "familias": {
     "todos": [
       {
@@ -31,12 +31,6 @@
         "link": "https://agenciasebrae.com.br/economia-e-politica/cerca-de-4-milhoes-de-mei-terao-as-dividas-com-a-uniao-perdoadas-nesta-sexta-feira-1o/",
         "fonte": "Agência Sebrae",
         "data": "2026-12-31T15:55:02.000Z"
-      },
-      {
-        "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-31T14:22:00.000Z"
       },
       {
         "titulo": "Feira do Empreendedor 2027 abre pré-inscrições para mais de mil reuniões de negócios",
@@ -93,10 +87,10 @@
     "servicos": [],
     "imoveis": [
       {
-        "titulo": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
-        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+        "titulo": "Nova regra muda destinação da poupança para imóveis",
+        "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
         "fonte": "Agência Brasil",
-        "data": "2026-12-31T14:22:00.000Z"
+        "data": "2027-01-02T12:15:00.000Z"
       }
     ],
     "digital": []
